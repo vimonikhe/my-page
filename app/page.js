@@ -9,7 +9,7 @@ export default function Home() {
     <div className={styles.general}>
       <div className={styles.Firstbackground}>
         <div className={styles.madebyvictor}>
-          Made<span className={styles.by}>by</span>Victor
+          MADE<span className={styles.by}>BY</span>VICTOR
         </div>
         <div className={styles.menu}>
           <Link className={styles.menulink} href="#projects">
@@ -311,7 +311,8 @@ export default function Home() {
         </div>
       </div>
       <footer className={styles.footer}>
-        © 2026 MadebyVictor.{"    "}Built with Next.js
+        © 2026 MadebyVictor.
+        <span className={styles.bwn}>Built with Next.js</span>
       </footer>
     </div>
   );
