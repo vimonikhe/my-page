@@ -124,15 +124,16 @@ export default function Home() {
               Hello, <span className={styles.im}>{"I'm"}</span>
             </div>
             <div className={styles.victorimonikhe}>Victor Imonikhe</div>
+            <div className={styles.fandbd}>
+              Frontend Developer ┃ Business & Data Analyst
+            </div>
             <div className={styles.introduction}>
               {
                 " I build digital experiences and turn data into insights. I'm a technology professional focused on frontend development, business and data analytics, combining creativity, problem-solving and analytical thinking to build useful digital solutions."
               }{" "}
               <span className={styles.connect}>Let's connect!</span>
             </div>
-            <div className={styles.fandbd}>
-              Frontend Developer ┃ Business & Data Analyst
-            </div>
+
             <div className={styles.socials}>
               <a
                 href="tel:08112825969"
