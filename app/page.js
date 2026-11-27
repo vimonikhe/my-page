@@ -5,6 +5,7 @@ import Link from "next/link";
 import styles from "./page.module.css";
 
 export default function Home() {
+  const [projects, setprojects] = useState(false);
   return (
     <div className={styles.general}>
       <div className={styles.Firstbackground}>
@@ -12,19 +13,99 @@ export default function Home() {
           MADE<span className={styles.by}>BY</span>VICTOR
         </div>
         <div className={styles.menu}>
-          <Link className={styles.menulink} href="#projects">
-            <div className={styles.projects}>Projects</div>
-          </Link>
+          <div className={styles.projectwrapper}>
+            <div onClick={() => setprojects(!projects)}>
+              {" "}
+              {projects ? (
+                <div className={styles.projects}>Projects ✖</div>
+              ) : (
+                <div className={styles.projects}>Projects ⮟</div>
+              )}
+            </div>
+            {projects ? (
+              <div className={styles.projectdropdown}>
+                <div
+                  className={styles.webp}
+                  onClick={() => setprojects(!projects)}
+                >
+                  <Link href="#webprojects" className={styles.w}>
+                    {" "}
+                    Web Projects
+                  </Link>
+                </div>
+                <div
+                  className={styles.analytic}
+                  onClick={() => setprojects(!projects)}
+                >
+                  {" "}
+                  <Link href="#projects" className={styles.a}>
+                    {" "}
+                    Analytics projects
+                  </Link>
+                </div>
+              </div>
+            ) : (
+              ""
+            )}
+          </div>
           <Link className={styles.menulink} href="#contact">
             <div className={styles.contact}>Contact</div>
           </Link>
           <div>
-            <a
-              href="https://drive.google.com/file/d/1SrOtJHdfgeGPlsM9ccs2Nv6baBkvQpGd/view?usp=sharing"
-              target="_blank"
-            >
+            <a href="/victor-imonikhe-cv.pdf" target="_blank">
               {" "}
               <button className={styles.myresume}>My Resume 👤 </button>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div className={styles.Firstbackground2}>
+        <div className={styles.madebyvictor2}>
+          MADE<span className={styles.by2}>BY</span>VICTOR
+        </div>
+        <div className={styles.menu2}>
+          <div className={styles.projectwrapper2}>
+            <div onClick={() => setprojects(!projects)}>
+              {" "}
+              {projects ? (
+                <div className={styles.projects2}>Projects</div>
+              ) : (
+                <div className={styles.projects2}>Projects</div>
+              )}
+            </div>
+            {projects ? (
+              <div className={styles.projectdropdown2}>
+                <div
+                  className={styles.webp2}
+                  onClick={() => setprojects(!projects)}
+                >
+                  <Link href="#webprojects" className={styles.w2}>
+                    {" "}
+                    Web Projects
+                  </Link>
+                </div>
+                <div
+                  className={styles.analytic2}
+                  onClick={() => setprojects(!projects)}
+                >
+                  {" "}
+                  <Link href="#projects" className={styles.a2}>
+                    {" "}
+                    Analytics projects
+                  </Link>
+                </div>
+              </div>
+            ) : (
+              ""
+            )}
+          </div>
+          <Link className={styles.menulink2} href="#contact">
+            <div className={styles.contact2}>Contact</div>
+          </Link>
+          <div>
+            <a href="/victor-imonikhe-cv.pdf" target="_blank">
+              {" "}
+              <button className={styles.myresume2}>My Resume 👤 </button>
             </a>
           </div>
         </div>
@@ -45,9 +126,12 @@ export default function Home() {
             <div className={styles.victorimonikhe}>Victor Imonikhe</div>
             <div className={styles.introduction}>
               {
-                " I build responsive, accessible, and user-friendly web applications using React, Next.js, JavaScript,Typescript and modern CSS. I'm currently seeking opportunities as a Frontend Developer where I can contribute while continuing to grow."
+                " I build digital experiences and turn data into insights. I'm a technology professional focused on frontend development, business and data analytics, combining creativity, problem-solving and analytical thinking to build useful digital solutions."
               }{" "}
               <span className={styles.connect}>Let's connect!</span>
+            </div>
+            <div className={styles.fandbd}>
+              Frontend Developer ┃ Business & Data Analyst
             </div>
             <div className={styles.socials}>
               <a
@@ -117,6 +201,9 @@ export default function Home() {
         </div>
         <div id="projects" className={styles.websitesheading}>
           My <span className={styles.built}>Projects</span>{" "}
+        </div>
+        <div id="webprojects" className={styles.webprojects}>
+          Web Projects
         </div>
         <div className={styles.myworksintro}>
           {
