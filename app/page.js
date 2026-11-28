@@ -3,15 +3,19 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import styles from "./page.module.css";
+import {
+  ChevronDown,
+  ChevronUp,
+  Code2,
+  ChartNoAxesCombined,
+  FileUser,
+} from "lucide-react";
 
 export default function Home() {
   const [projects, setprojects] = useState(false);
   return (
     <div className={styles.general}>
-      <div
-        className={styles.Firstbackground}
-        onClick={() => setprojects(!projects)}
-      >
+      <div className={styles.Firstbackground}>
         <div className={styles.madebyvictor}>
           MADE<span className={styles.by}>BY</span>VICTOR
         </div>
@@ -20,9 +24,13 @@ export default function Home() {
             <div onClick={() => setprojects(!projects)}>
               {" "}
               {projects ? (
-                <div className={styles.projects}>Projects ✖</div>
+                <div className={styles.projects}>
+                  Projects <ChevronUp size={18} />
+                </div>
               ) : (
-                <div className={styles.projects}>Projects ⮟</div>
+                <div className={styles.projects}>
+                  Projects <ChevronDown size={18} />
+                </div>
               )}
             </div>
             {projects ? (
@@ -32,8 +40,8 @@ export default function Home() {
                   onClick={() => setprojects(!projects)}
                 >
                   <Link href="#webprojects" className={styles.w}>
-                    {" "}
-                    Web Projects
+                    <Code2 size={18} strokeWidth={1.8} />
+                    <span> Web Projects</span>
                   </Link>
                 </div>
                 <div
@@ -42,8 +50,8 @@ export default function Home() {
                 >
                   {" "}
                   <Link href="#projects" className={styles.a}>
-                    {" "}
-                    Analytics projects
+                    <ChartNoAxesCombined size={18} strokeWidth={1.8} />
+                    <span> Analytics projects</span>
                   </Link>
                 </div>
               </div>
@@ -57,15 +65,14 @@ export default function Home() {
           <div>
             <a href="/victor-imonikhe-cv.pdf" target="_blank">
               {" "}
-              <button className={styles.myresume}>My Resume 👤 </button>
+              <button className={styles.myresume}>
+                My Resume <FileUser size={18} strokeWidth={1.8} />{" "}
+              </button>
             </a>
           </div>
         </div>
       </div>
-      <div
-        className={styles.Firstbackground2}
-        onClick={() => setprojects(!projects)}
-      >
+      <div className={styles.Firstbackground2}>
         <div className={styles.madebyvictor2}>
           MADE<span className={styles.by2}>BY</span>VICTOR
         </div>
@@ -74,9 +81,13 @@ export default function Home() {
             <div onClick={() => setprojects(!projects)}>
               {" "}
               {projects ? (
-                <div className={styles.projects2}>Projects</div>
+                <div className={styles.projects2}>
+                  Projects <ChevronUp size={16} />
+                </div>
               ) : (
-                <div className={styles.projects2}>Projects</div>
+                <div className={styles.projects2}>
+                  Projects <ChevronDown size={16} />
+                </div>
               )}
             </div>
             {projects ? (
@@ -87,7 +98,7 @@ export default function Home() {
                 >
                   <Link href="#webprojects" className={styles.w2}>
                     {" "}
-                    Web Projects
+                    <Code2 size={18} strokeWidth={1.8} /> Web Projects
                   </Link>
                 </div>
                 <div
@@ -96,7 +107,7 @@ export default function Home() {
                 >
                   {" "}
                   <Link href="#projects" className={styles.a2}>
-                    {" "}
+                    <ChartNoAxesCombined size={18} strokeWidth={1.8} />
                     Analytics projects
                   </Link>
                 </div>
@@ -111,14 +122,17 @@ export default function Home() {
           <div>
             <a href="/victor-imonikhe-cv.pdf" target="_blank">
               {" "}
-              <button className={styles.myresume2}>My Resume 👤 </button>
+              <button className={styles.myresume2}>
+                My Resume <FileUser size={18} strokeWidth={1.8} />{" "}
+              </button>
             </a>
           </div>
         </div>
       </div>
       <div
         className={styles.Secondbackground}
-        onClick={() => setprojects(!projects)}
+        onClick={() => setprojects(false)}
+        onMouseEnter={() => setprojects(false)}
       >
         <div className={styles.herosectionandimage}>
           <div className={styles.herosection}>

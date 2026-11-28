@@ -24,9 +24,10 @@ body {
   display: flex;
   justify-content: space-between;
   animation: hideIntro 2s forwards;
-  position: relative;
+  position: sticky;
+  top: 0;
   overflow: visible;
-  z-index: 1000;
+  z-index: 2000;
   font-family: sans-serif;
 }
 @keyframes hideIntro {
@@ -78,6 +79,18 @@ body {
   font-family: var(--font-cormorant);
   color: whitesmoke;
   text-decoration: none;
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  line-height: 1;
+}
+.projects2 svg {
+  display: block;
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
 }
 
 .projectdropdown2 {
@@ -127,11 +140,28 @@ body {
 }
 .w2,
 .a2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
   text-decoration: none;
+  color: #63f8ba;
+}
+.w2 span,
+.a2 span {
   background: linear-gradient(to right, rgb(99, 248, 186), rgb(9, 198, 119));
   background-clip: text;
   -webkit-background-clip: text;
   color: transparent;
+}
+.w2:hover,
+.a2:hover {
+  color: whitesmoke;
+}
+.w2:hover span,
+.a2:hover span {
+  color: whitesmoke;
+  background: none;
 }
 
 .contact2 {
@@ -148,6 +178,18 @@ body {
   border-radius: 2;
   font-weight: bold;
   font-size: 12px;
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  line-height: 1;
+}
+.myresume svg {
+  display: block;
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
 }
 
 .Secondbackground {
@@ -601,11 +643,12 @@ body {
   .Firstbackground {
     background-color: rgb(15, 16, 16);
     height: 60px;
-    position: relative;
+    position: sticky;
+    top: 0;
     overflow: visible;
     display: flex;
     justify-content: space-between;
-    z-index: 1000;
+    z-index: 2000;
     font-family: sans-serif;
     animation: hideIntro 2s forwards;
   }
@@ -656,6 +699,18 @@ body {
     font-family: var(--font-cormorant);
     color: whitesmoke;
     text-decoration: none;
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    line-height: 1;
+  }
+  .projects svg {
+    display: block;
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
   }
   .projects:hover {
     color: rgb(40, 227, 149);
@@ -663,16 +718,27 @@ body {
   .projectdropdown {
     position: fixed;
     top: 60;
-    left: 60%;
+    left: 55%;
     transform: translate(-50%, -50%);
-    width: 150;
+    width: 300;
     display: block;
     z-index: 1000;
     text-align: center;
     text-decoration: none;
-    background-color: #151515;
+    background-color: #021f17;
     border-radius: 10px;
     animation: dropdown 0.35s ease forwards;
+  }
+  .projectdropdown a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+  .projectdropdown a svg {
+    display: inline-block;
+    opacity: 1;
+    visibility: visible;
   }
   @keyframes dropdown {
     from {
@@ -706,7 +772,15 @@ body {
   }
   .w,
   .a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
     text-decoration: none;
+    color: #63f8ba;
+  }
+  .w span,
+  .a span {
     background: linear-gradient(to right, rgb(99, 248, 186), rgb(9, 198, 119));
     background-clip: text;
     -webkit-background-clip: text;
@@ -716,6 +790,12 @@ body {
   .a:hover {
     color: whitesmoke;
   }
+  .w:hover span,
+  .a:hover span {
+    color: whitesmoke;
+    background: none;
+  }
+
   .contact {
     cursor: pointer;
     font-weight: bold;
@@ -735,6 +815,18 @@ body {
     padding: 5px 7px 5px 7px;
     border-radius: 2;
     font-weight: bolder;
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    line-height: 1;
+  }
+  .myresume svg {
+    display: block;
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
   }
   .myresume:hover {
     background: white;
