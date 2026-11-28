@@ -8,7 +8,10 @@ export default function Home() {
   const [projects, setprojects] = useState(false);
   return (
     <div className={styles.general}>
-      <div className={styles.Firstbackground}>
+      <div
+        className={styles.Firstbackground}
+        onClick={() => setprojects(!projects)}
+      >
         <div className={styles.madebyvictor}>
           MADE<span className={styles.by}>BY</span>VICTOR
         </div>
@@ -59,7 +62,10 @@ export default function Home() {
           </div>
         </div>
       </div>
-      <div className={styles.Firstbackground2}>
+      <div
+        className={styles.Firstbackground2}
+        onClick={() => setprojects(!projects)}
+      >
         <div className={styles.madebyvictor2}>
           MADE<span className={styles.by2}>BY</span>VICTOR
         </div>
@@ -110,7 +116,10 @@ export default function Home() {
           </div>
         </div>
       </div>
-      <div className={styles.Secondbackground}>
+      <div
+        className={styles.Secondbackground}
+        onClick={() => setprojects(!projects)}
+      >
         <div className={styles.herosectionandimage}>
           <div className={styles.herosection}>
             <img
