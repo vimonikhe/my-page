@@ -51,7 +51,7 @@ export default function Home() {
                   {" "}
                   <Link href="#projects" className={styles.a}>
                     <ChartNoAxesCombined size={18} strokeWidth={1.8} />
-                    <span> Analytics projects</span>
+                    <span> Analytics Projects</span>
                   </Link>
                 </div>
               </div>
@@ -108,7 +108,7 @@ export default function Home() {
                   {" "}
                   <Link href="#projects" className={styles.a2}>
                     <ChartNoAxesCombined size={18} strokeWidth={1.8} />
-                    Analytics projects
+                    Analytics Projects
                   </Link>
                 </div>
               </div>
