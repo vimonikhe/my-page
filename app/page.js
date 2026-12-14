@@ -343,6 +343,32 @@ export default function Home() {
               </div>
             </div>
           </Link>
+          <Link
+            className={styles.card5link}
+            href="https://house-of-calidad.onrender.com/"
+            target="_blank"
+          >
+            <div className={styles.card5}>
+              <div className={styles.cyoonerimagecontainer}>
+                <img
+                  src="houseofcalidad.jpg"
+                  width="100%"
+                  height="200"
+                  alt="cyooner"
+                />
+              </div>
+              <div className={styles.houseofcalidad}> HOUSE OF CALIDAD</div>
+              <div className={styles.houseofcalidadintro}>
+                A luxury videography and cinematography brand built around the
+                idea of purposful,timeless and intentional visual story telling.
+                <div className={styles.houseofcalidadtools}>
+                  <button className={styles.toolss}>React</button>
+                  <button className={styles.toolss}>Next js</button>
+                  <button className={styles.toolss}>Javascript</button>
+                </div>
+              </div>
+            </div>
+          </Link>
         </div>
         <div className={styles.connect2}>
           {"Let's"} <span className={styles.connectspan}>Connect</span>

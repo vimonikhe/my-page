@@ -194,7 +194,7 @@ body {
 }
 
 .Secondbackground {
-  min-height: 3200;
+  min-height: 3300;
   height: auto;
   width: 100%;
   background: url("/back.jpg");
@@ -396,12 +396,15 @@ body {
 .card1link,
 .card2link,
 .card3link,
-.card4link {
+.card4link,
+.card5link {
   text-decoration: none;
 }
 .card1,
 .card2,
-.card3 {
+.card3,
+.card4,
+.card5 {
   background: rgb(18, 21, 20);
   height: 400px;
   padding: 0px 0px 20px 0px;
@@ -413,7 +416,8 @@ body {
 .marshallswears,
 .cyooner,
 .dietpage,
-.votegreen {
+.votegreen,
+.houseofcalidad {
   color: rgb(158, 160, 159);
   padding: 10px 10px 7px 10px;
   font-family: var(--font-cormorant);
@@ -421,7 +425,8 @@ body {
 .marshallswearsintro,
 .cyoonerintro,
 .dietpageintro,
-.votegreenintro {
+.votegreenintro,
+.houseofcalidadintro {
   color: rgb(206, 218, 214);
   padding: 7px 10px 10px 10px;
   font-family: var(--font-manrope);
@@ -429,7 +434,8 @@ body {
 .marshallswearstools,
 .cyoonertools,
 .dietpagetools,
-.votegreentools {
+.votegreentools,
+.houseofcalidadtools {
   padding: 10px 10px 10px 10px;
   display: flex;
   flex-wrap: wrap;
@@ -1036,13 +1042,15 @@ body {
   .card1link,
   .card2link,
   .card3link,
-  .card4link {
+  .card4link,
+  .card5link {
     text-decoration: none;
   }
   .card1,
   .card2,
   .card3,
-  .card4 {
+  .card4,
+  .card5 {
     background: rgb(18, 21, 20);
     max-width: 350px;
     height: 450px;
@@ -1054,7 +1062,8 @@ body {
   .card1:hover,
   .card2:hover,
   .card3:hover,
-  .card4:hover {
+  .card4:hover,
+  .card5:hover {
     opacity: 0.6;
     cursor: pointer;
     animation: float 4s ease-in-out infinite;
@@ -1062,7 +1071,8 @@ body {
   .marshallswears,
   .dietpage,
   .cyooner,
-  .votegreen {
+  .votegreen,
+  .houseofcalidad {
     color: rgb(158, 160, 159);
     padding: 10 20 10 20;
     font-family: var(--font-cormorant);
@@ -1070,7 +1080,8 @@ body {
   .marshallswearsintro,
   .dietpageintro,
   .cyoonerintro,
-  .votegreenintro {
+  .votegreenintro,
+  .houseofcalidadintro {
     color: rgb(206, 218, 214);
     padding: 10 20 10 20;
     font-family: var(--font-manrope);
@@ -1078,7 +1089,8 @@ body {
   .marshallswearstools,
   .cyoonertools,
   .votegreentools,
-  .dietpagetools {
+  .dietpagetools,
+  .houseofcalidadtools {
     padding: 20 20 20 20;
     display: flex;
     flex-wrap: wrap;
