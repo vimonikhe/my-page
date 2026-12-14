@@ -289,7 +289,7 @@ export default function Home() {
           </Link>
           <Link
             className={styles.card3link}
-            href="https://cyooner.com/"
+            href="https://cyooner-379p.onrender.com/"
             target="_blank"
           >
             <div className={styles.card3}>
@@ -317,7 +317,7 @@ export default function Home() {
           </Link>
           <Link
             className={styles.card4link}
-            href="https://votegreenproducts.com/"
+            href="https://vote-green-products-1.onrender.com/"
             target="_blank"
           >
             <div className={styles.card4}>

@@ -184,6 +184,7 @@ body {
   justify-content: center;
   gap: 4px;
   line-height: 1;
+  text-decoration: none;
 }
 .myresume svg {
   display: block;
