@@ -194,12 +194,11 @@ body {
 }
 
 .Secondbackground {
-  min-height: 3300;
-  height: auto;
+  min-height: 3400;
   width: 100%;
   background: url("/back.jpg");
   background-size: cover;
-  padding: 50px 0px 0px 0px;
+  padding: 50px 0px 40px 0px;
   opacity: 0;
   animation: showSite 1.5s forwards;
   animation-delay: 2s;
@@ -402,9 +401,7 @@ body {
 }
 .card1,
 .card2,
-.card3,
-.card4,
-.card5 {
+.card3 {
   background: rgb(18, 21, 20);
   height: 400px;
   padding: 0px 0px 20px 0px;
@@ -434,9 +431,15 @@ body {
 .marshallswearstools,
 .cyoonertools,
 .dietpagetools,
-.votegreentools,
-.houseofcalidadtools {
+.votegreentools {
   padding: 10px 10px 10px 10px;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 10px;
+  row-gap: 10px;
+}
+.houseofcalidadtools {
+  padding: 10px 10px 10px 0;
   display: flex;
   flex-wrap: wrap;
   column-gap: 10px;
@@ -463,7 +466,8 @@ body {
   border-radius: 10;
 }
 
-.card4 {
+.card4,
+.card5 {
   background: rgb(18, 21, 20);
   max-height: 450px;
   height: 100%;

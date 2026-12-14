@@ -360,11 +360,13 @@ export default function Home() {
               <div className={styles.houseofcalidad}> HOUSE OF CALIDAD</div>
               <div className={styles.houseofcalidadintro}>
                 A luxury videography and cinematography brand built around the
-                idea of purposful,timeless and intentional visual story telling.
+                idea of purposeful,timeless and intentional visual story
+                telling.
                 <div className={styles.houseofcalidadtools}>
                   <button className={styles.toolss}>React</button>
                   <button className={styles.toolss}>Next js</button>
                   <button className={styles.toolss}>Javascript</button>
+                  <button className={styles.toolss}>zustand</button>
                 </div>
               </div>
             </div>
