@@ -847,7 +847,7 @@ body {
     background: url("/back.jpg");
     background-size: cover;
     min-height: 2150;
-    padding: 50px 0px 0px 20px;
+    padding: 50px 0px 50px 20px;
     box-sizing: border-box;
     opacity: 0;
     animation: showSite 1.5s forwards;
