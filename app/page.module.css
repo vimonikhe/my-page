@@ -1093,9 +1093,15 @@ body {
   .marshallswearstools,
   .cyoonertools,
   .votegreentools,
-  .dietpagetools,
-  .houseofcalidadtools {
+  .dietpagetools {
     padding: 20 20 20 20;
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 10px;
+    row-gap: 15px;
+  }
+  .houseofcalidadtools {
+    padding: 20 20 20 0;
     display: flex;
     flex-wrap: wrap;
     column-gap: 10px;
